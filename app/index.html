@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f2e23">
+<title>DompetKeluarga — Anggaran Rumah Tangga Keluarga Prasetyo</title>
+<meta name="description" content="DompetKeluarga: anggaran rumah tangga Keluarga Prasetyo — ringkasan, transaksi, anggaran, tagihan, tabungan, dan laporan. Semua data tersimpan di perangkat Anda, tanpa internet.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/ringkasan"><span class="brand-mark">Rp</span> DompetKeluarga</a>
+    <nav id="main-nav" aria-label="Navigasi utama">
+      <a href="#/ringkasan">Ringkasan</a>
+      <a href="#/transaksi">Transaksi</a>
+      <a href="#/anggaran">Anggaran</a>
+      <a href="#/tagihan">Tagihan</a>
+      <a href="#/tabungan">Tabungan</a>
+      <a href="#/laporan">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>DompetKeluarga — anggaran rumah tangga Keluarga Prasetyo, Jakarta Selatan.
+    Data contoh tersimpan di peramban Anda (localStorage) dan tidak pernah dikirim ke mana pun.
+    Semua angka dalam Rupiah.</p>
+    <p><button class="btn small" id="reset-data" type="button">Kembalikan data contoh</button>
+    <a href="#/laporan">Unduh laporan CSV</a></p>
+  </div>
+</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
